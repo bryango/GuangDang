@@ -1,0 +1,124 @@
+Key	English	Chinese(Simplified)
+menu.autosave	Auto Save	自动保存
+menu.help1	Which file to save to?	保存到哪个文件？
+menu.help2	Which file to load?	读取哪个文件？
+menu.item	Items	物品
+menu.save	Save	保存
+menu.end	End Game	游戏结束
+menu.load	Continue	继续游戏
+menu.cancel	Cancel	取消
+menu.options	options	选项
+menu.language	Language	语言
+menu.BGMv	BGM	背景声
+menu.BGSv	BGS	背景音
+menu.SEv	SE	声效
+menu.MEv	ME	音效
+menu.textsp	Text Speed	文本速度
+menu.textse	Instinct	立刻显示
+menu.start	Start	开始游戏
+menu.back	Back to Title	回到标题
+menu.option	Option	选项
+autosaved	\{Auto Saved	  \{已自动保存
+c1	\C[16]—— Game Controls ——\C[0]	\C[16]—— 游戏操作说明 ——\C[0]
+c2	Use \C[3]arrow keys (↑↓←→)\C[0] to control character movement	使用 \C[3]方向键 (↑↓←→)\C[0] 控制角色移动
+c3	Press \C[3][Z]\C[0] or \C[3][Enter]\C[0] to confirm/interact	按 \C[3][Z]\C[0] 或 \C[3][Enter]\C[0] 确定/互动
+c4	Press \C[3][X]\C[0] or \C[3][Esc]\C[0] to cancel/open menu	按 \C[3][X]\C[0] 或 \C[3][Esc]\C[0] 取消/打开菜单
+c5	Press \C[3][Shift]\C[0] while moving to \C[3]run\C[0]	按 \C[3][Shift]\C[0] 配合移动可进行 \C[3]跑步\C[0]
+m1.11.1	You don't seem to belong here.\.\. little kitty	你似乎不属于这里,\.\.小猫咪
+m1.11.2	The person in charge here only comes to clean it once a month	这个院子早就废弃了,\.\.主管这里的人一个月才来打扫一次
+m1.11.3	Before that. your area of activity is limited to this courtyard	在此之前\.你的活动范围就仅限这个院子里了
+m1.11.4	Do you see that iron gate over there	看到那边的铁门了吗
+m1.11.5	That is the only exit of this courtyard	那是这个院子唯一的出口
+m1.11.6	Anything that can’t fly will starve to death here	不会飞的都会饿死在这里
+m1.11.7	Mm——\.\. I can still help you a little	嗯————\.\.我还是能帮帮你的
+m1.11.8	Because you are very thin right now	因为你现在很瘦
+m1.11.9	You can go down through the sewer window over there	可以从那边的下水道窗口下去
+m1.11.10	It should lead outside the courtyard	应该能到院子外面
+m1.11.11	Go and take a look	你去瞧瞧吧
+m1.11.12	Check the sewer entrance on the right	去看看右侧的下水道入口
+m1.11.13	It’s rusted and won’t open?	生锈了打不开?
+m1.11.14	That’s going to be a problem	这可不好办了
+m1.11.15	There’s a Goose on the rooftop above	上面的天台上有一只白鹅
+m1.11.16	He’s traveled far and wide for many years	他多年走南闯北
+m1.11.17	He should have a way to get you out	应该有办法带你出去
+m1.11.18	Also	还有
+m1.11.19	You can borrow this for now	借你这个用一下
+m1.11.20	Obtained scissors	获得了剪刀
+goodluck	Good luck	祝你好运
+m1.11.21	Thanks for returning the scissors to me	谢谢你还给我剪刀
+chengjiu	\>Achievement obtained: “A Borrowing-and-Returning Heroic Cat”  	\>获得成就:「有借有还的豪猫」
+kugua	Wow, bitter melon—where did you get this?	哇 苦瓜,你哪里搞到的
+m1.11.22	By the way, thanks for returning the scissors to me	顺带一提谢谢你还给我剪刀
+m1.9.1	A vending machine. There seems to be something inside	一个自动贩卖机,里面似乎有东西
+m1.9.2	Insert a coin to buy something?	投币买东西？
+m1.9.3	Obtained cat biscuits	获得了猫咪小饼干
+m1.9.4	Sold out	已经买完了
+m1.10.1	Some items. There are a few wooden planks inside	一些杂物,里面有几个木板
+m1.10.2	Try taking out the planks?	尝试用取出木板?
+m1.10.3	Obtained wooden planks	获得了木板
+m1.10.4	The planks are locked with wire	木板被铁丝锁住了
+m1.7.1	This is where I slept last night	这是昨晚睡觉的地方
+m1.7.2	Check it?	检查一下?
+m1.7.3	Obtained a hammer	获得了锤子
+m1.1.1	A trapdoor. It’s not locked, just rusted shut	一个活板门,没有锁,只是锈死了
+m1.1.2	Tools are needed to open it	需要工具才能打开
+m1.1.3	Go ask Mr. Crow	去问问乌鸦先生
+m1.1.4	Use the Holy Sword of Physics to pry the door open?	使用物理学圣剑撬开门?
+m1.1.5	Use bitter melon to break the door?	使用苦瓜破门?
+m1.6.1	A sturdy iron-bar gate	结实的铁栅栏门
+m1.6.2	It’s already locked	已经被锁死了
+m1.6.3	Cannot be opened	无法打开
+m1.2.1	A broken ladder at the bottom	底部断掉的梯子
+m1.2.2	Some tools are needed to repair it	需要一些工具修复
+m1.2.3	Use wooden plank to fix the ladder?	用木板修复梯子?
+m1.2.4	The ladder can be used now	梯子可以用了
+m2.6.1	A piggy bank	一个存钱罐
+m2.6.2	Smash it with the hammer?	用锤子砸碎?
+m2.6.3	Obtained coin	获得了硬币
+m2.6.4	It’s already broken	已经碎了
+m2.2	Incorrect password	密码不正确
+m2.5.1	Are you the Potato Princess?	你是土豆公主吗
+m2.5.2	Oh—so you’re a cat	哦哦,原来是一只猫咪
+m2.5.3	This is the first time a four-legged little animal has come here	这里还是第一次来这里的四条腿的小动物
+m2.5.4	Usually only some birds stop here to rest	这里向来只有一些鸟类会在这里歇歇脚
+m2.5.5	Oh oh	奥奥
+m2.5.6	I see	我懂了
+m2.5.7	You want me to help you get out through the sewer	你想让我帮你从下水道那里出去
+m2.5.8	That’s easy	这个简单
+m2.5.9	But you have to help me first	但是你得先帮我
+m2.5.10	Downstairs is the crow’s territory	楼下是乌鸦的地盘
+m2.5.11	I can’t go down there	我不能下去
+m2.5.12	Help me get some snacks from below	你帮我搞一点下面的零食
+m2.5.13	Get some snacks for the Goose	给白鹅整点小零食
+m2.5.14	tell you a secret—I used to be a gate boss, but I ate too much	偷偷告诉你，我原本是守门BOSS，后来因为太能吃被调岗了。
+m2.5.15	tell you a secret—I once chased a swan, she mocked my walk	偷偷告诉你，我年轻的时候追过一只天鹅，她嫌我走路外八。
+m2.5.16	tell you a secret—I don’t stay here all day, I go fishing after work	偷偷告诉你，你以为我天天在这儿，其实我下班就去隔壁池塘摸鱼。
+m2.5.17	tell you a secret—I learned human speech from a wizard	偷偷告诉你，我会说人话是因为以前被巫师上过“沟通课”，但我没认真听。
+m2.5.18	Ugh, this is so annoying—stop asking me questions	哎呀烦死了不要再问我问题了
+m2.5.19	Fine, here you go	给你得了
+m2.5.20	Obtained the Holy Sword of Physics	获得了物理学圣剑
+m2.5.21	Wow! Cat biscuits	哇！是猫咪小饼干
+m2.5.22	\>“Crunch crunch” \<Delicious	\>「嚼嚼嚼」\<好吃
+m2.5.23	I’ll give it to you	送给你啦
+m2.5.24	Obtained the artifact: Holy Sword of Physics	获得了神器 物理学圣剑
+m2.5.25	Whoa! It’s bitter melon	窝趣! 是苦瓜
+m3	Obtained the artifact: Bitter Melon	获得了神器 苦瓜
+i.kugua	Bitter Melon	苦瓜
+i.yingbi	coins	硬币
+i.binggan	Cat biscuits	小猫咪饼干
+i.qiaogun	Holy Sword of Physics	物理学圣剑
+i.muban	wooden plank	木板
+i.chuizi	hammer	锤子
+i.jiandao	scissors	剪刀
+yes	yes	是
+no	no	否
+bm	!!Danger Bitter Mellon!!	!!苦瓜危险!!
+m1.k.1	old air conditioner outdoor unit ,not been used for a long time	废旧的空调外机,已经很久没有使用了
+m1.k.2	the author was too lazy to draw the animation	问就是作者懒得画转起来的动画
+i1	 the Bitter Melon Little animals all dread bitter melon	神器苦瓜 小动物们都怕苦瓜
+i2	A hammer, neither too big nor too small	不小不大的锤子
+i3	A coin, enough to buy something	一块钱,可以用来买东西
+i4	Its length can fix a ladder	长度可以用来修复梯子
+i5	Pry open that rusty door	把生锈的门撬开吧
+i6	Heavy scissors, sharp enough to cut wire	很重的大剪刀,可以剪断铁丝
+i7	Goose love to eat	白鹅喜欢吃的东西
